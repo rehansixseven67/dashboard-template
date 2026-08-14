@@ -3,12 +3,8 @@
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\PostController;
 
-Route::get('/', function () {
-    return view('index');
-});
-
 Route::resource('posts', PostController::class);
 
-Route::get('/user', function () {
+Route::get('/', function () {
     return view('user.index');
-});
+}); // test

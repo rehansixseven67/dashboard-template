@@ -155,7 +155,7 @@
           </ul>
         </li>
         <li>
-          <a href="/user">
+          <a href="/">
             <div class="parent-icon"><i class="bi bi-person-lines-fill"></i>
             </div>
             <div class="menu-title">User Profile</div>
